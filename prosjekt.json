@@ -1,0 +1,353 @@
+{
+  "nodes": [
+    {
+      "id": "HF-01",
+      "name": "ØX / Burger King",
+      "type": "HF",
+      "x": 172.72775268554688,
+      "y": 188.90240478515625,
+      "note": "125 A til pariserhjul; 5/6 × 63 A må avklares; 2 × 32 A til kjøl",
+      "mapLabel": "PL-01"
+    },
+    {
+      "id": "HF-02",
+      "name": "Sort Powerlock-skap",
+      "type": "HF",
+      "x": 192.258544921875,
+      "y": 266.67315673828125,
+      "note": "4 × 32 A + 2 × 63 A til varme; 2 × 63 A til boder",
+      "mapLabel": "PL-02"
+    },
+    {
+      "id": "PL-01",
+      "name": "Powerlock-kilde ØX",
+      "x": 164.35592651367188,
+      "y": 174.80455017089844,
+      "type": "Brønn",
+      "note": "Omtrentlig plassering",
+      "mapLabel": "PL-Uttak"
+    },
+    {
+      "id": "UF-02",
+      "name": "Pinnevaffeldama",
+      "type": "UF",
+      "x": 229.17950439453125,
+      "y": 342.54095458984375,
+      "note": "63 A: 2 × 25 m; 2 × 10 m 32 A; 3 Schuko",
+      "size": 55
+    },
+    {
+      "id": "UF-03",
+      "name": "Hot Chocolate",
+      "type": "UF",
+      "x": 226.53758239746094,
+      "y": 371.5902404785156,
+      "note": "2 × 63 A kabler, lengde ukjent; 32 A videre UF-04",
+      "size": 60
+    },
+    {
+      "id": "UF-12",
+      "name": "Kjøkken",
+      "type": "UF",
+      "x": 231.8221893310547,
+      "y": 221.29281616210938,
+      "note": "63 A rack; ekstra 32 A skap til grill; lengder ukjent",
+      "size": 55,
+      "mapLabel": "UF Kjøkken"
+    },
+    {
+      "name": "32 A stålskap",
+      "type": "UF",
+      "generic": true,
+      "note": "",
+      "id": "mxad172gj56r",
+      "x": 238.9665069580078,
+      "y": 207.52706909179688,
+      "size": 40
+    },
+    {
+      "name": "32 A stålskap",
+      "type": "UF",
+      "generic": true,
+      "note": "",
+      "id": "mxad18o4ryey",
+      "x": 238.7921142578125,
+      "y": 211.8903350830078,
+      "size": 40
+    },
+    {
+      "name": "32 A stålskap",
+      "type": "UF",
+      "generic": true,
+      "note": "",
+      "id": "mxad1a7agob3",
+      "x": 239.00701904296875,
+      "y": 202.92164611816406,
+      "size": 40
+    },
+    {
+      "id": "UF-13",
+      "name": "",
+      "type": "UF",
+      "x": 195.61968994140625,
+      "y": 217.5594024658203,
+      "note": "3 × 63 A inn; 4 × 63 A videre, splittertype ukjent",
+      "size": 60,
+      "mapLabel": "Splitter"
+    },
+    {
+      "name": "Varmeovn 18 kW",
+      "type": "Varmeovn",
+      "generic": true,
+      "note": "",
+      "id": "mxadb3fghg7v",
+      "x": 262.6683349609375,
+      "y": 247.15415954589844,
+      "mapLabel": "18 kW",
+      "size": 70
+    },
+    {
+      "name": "Varmeovn 18 kW",
+      "type": "Varmeovn",
+      "generic": true,
+      "note": "",
+      "id": "mxadbopsbpwa",
+      "x": 275.7043151855469,
+      "y": 272.6011657714844,
+      "mapLabel": "18 kW",
+      "size": 70
+    },
+    {
+      "name": "Varmeovn 18 kW",
+      "type": "Varmeovn",
+      "generic": true,
+      "note": "",
+      "id": "mxadc5wqd1oo",
+      "x": 285.5272216796875,
+      "y": 305.67486572265625,
+      "mapLabel": "18 kW",
+      "size": 70
+    },
+    {
+      "name": "Varmeovn 18 kW",
+      "type": "Varmeovn",
+      "generic": true,
+      "note": "",
+      "id": "mxadcjogwckq",
+      "x": 254.19776916503906,
+      "y": 280.6445007324219,
+      "mapLabel": "18 kW",
+      "size": 70
+    },
+    {
+      "name": "Varmeovn 18 kW",
+      "type": "Varmeovn",
+      "generic": true,
+      "note": "",
+      "id": "mxadczxol4be",
+      "x": 204.99472045898438,
+      "y": 320.54730224609375,
+      "mapLabel": "18 kW",
+      "size": 70
+    },
+    {
+      "name": "Varmeovn 18 kW",
+      "type": "Varmeovn",
+      "generic": true,
+      "note": "",
+      "id": "mxaddawrtik2",
+      "x": 242.9130859375,
+      "y": 312.1116638183594,
+      "mapLabel": "18 kW",
+      "size": 70
+    },
+    {
+      "name": "Varmeovn 18 kW",
+      "type": "Varmeovn",
+      "generic": true,
+      "note": "",
+      "id": "mxaddhb37uvo",
+      "x": 225.99667358398438,
+      "y": 283.8858642578125,
+      "mapLabel": "18 kW",
+      "size": 70
+    },
+    {
+      "name": "Varmeovn 18 kW",
+      "type": "Varmeovn",
+      "generic": true,
+      "note": "",
+      "id": "mxaddp6jtgxo",
+      "x": 274.3237609863281,
+      "y": 329.66363525390625,
+      "mapLabel": "18 kW",
+      "size": 70
+    },
+    {
+      "name": "63 A skap",
+      "type": "UF",
+      "generic": true,
+      "note": "",
+      "id": "mxadhybf5fyf",
+      "x": 265.8846435546875,
+      "y": 293.0791320800781,
+      "size": 60
+    },
+    {
+      "name": "32 A stålskap",
+      "type": "UF",
+      "generic": true,
+      "note": "",
+      "id": "mxadi8fbeqij",
+      "x": 251.20565795898438,
+      "y": 324.23248291015625,
+      "size": 55,
+      "mapLabel": "32 A stålskap "
+    },
+    {
+      "name": "32 A stålskap",
+      "type": "UF",
+      "generic": true,
+      "note": "",
+      "id": "mxadkzc66apg",
+      "x": 169.25462341308594,
+      "y": 245.927734375,
+      "mapLabel": "32 A stålskap Komprimatorer",
+      "size": 40
+    },
+    {
+      "name": "32 A stålskap",
+      "type": "UF",
+      "generic": true,
+      "note": "",
+      "id": "mxadl0qt7l2m",
+      "x": 169.12408447265625,
+      "y": 241.72439575195312,
+      "mapLabel": "32 A stålskap Komprimatorer",
+      "size": 40
+    },
+    {
+      "name": "32 A stålskap",
+      "type": "UF",
+      "generic": true,
+      "note": "",
+      "id": "mxadm7oqlkdg",
+      "x": 205.87246704101562,
+      "y": 228.9009246826172,
+      "size": 40,
+      "mapLabel": "32 A stålskap kjøkken"
+    },
+    {
+      "name": "32 A stålskap",
+      "type": "UF",
+      "generic": true,
+      "note": "",
+      "id": "mxadn9cfi633",
+      "x": 88.8653564453125,
+      "y": 288.23602294921875,
+      "size": 45
+    },
+    {
+      "name": "32 A stålskap",
+      "type": "UF",
+      "generic": true,
+      "note": "",
+      "id": "mxadnadhcs8y",
+      "x": 90.33497619628906,
+      "y": 271.0586853027344,
+      "size": 45
+    },
+    {
+      "name": "Varmeovn 18 kW",
+      "type": "Varmeovn",
+      "generic": true,
+      "note": "",
+      "id": "mxadngcuifk9",
+      "x": 88.83678436279297,
+      "y": 283.2882385253906,
+      "size": 45
+    },
+    {
+      "name": "Varmeovn 18 kW",
+      "type": "Varmeovn",
+      "generic": true,
+      "note": "",
+      "id": "mxadnhhkefyz",
+      "x": 90.46810531616211,
+      "y": 276.09954833984375,
+      "size": 45
+    },
+    {
+      "name": "Kommunal strømbrønn",
+      "type": "Kommunal brønn",
+      "generic": true,
+      "note": "",
+      "id": "mxadpap4xazn",
+      "x": 59.80451965332031,
+      "y": 252.97579956054688,
+      "size": 45
+    },
+    {
+      "name": "Kommunal strømbrønn",
+      "type": "Kommunal brønn",
+      "generic": true,
+      "note": "",
+      "id": "mxadphqkyldb",
+      "x": 121.0325698852539,
+      "y": 309.8080139160156,
+      "size": 50
+    }
+  ],
+  "edges": [
+    {
+      "id": "mxacspc6gq32",
+      "a": "HF-02",
+      "b": "PL-01",
+      "type": "Powerlock",
+      "length": "30",
+      "note": "",
+      "points": [
+        {
+          "x": 160.53004455566406,
+          "y": 264.0018005371094,
+          "joint": true,
+          "meters": "10"
+        },
+        {
+          "x": 162.09146118164062,
+          "y": 241.32376098632812,
+          "joint": true,
+          "meters": ""
+        }
+      ]
+    },
+    {
+      "id": "mxadpvzgtzfj",
+      "a": "mxadphqkyldb",
+      "b": "mxadn9cfi633",
+      "type": "32 A",
+      "length": "",
+      "note": "",
+      "points": [
+        {
+          "x": 87.39930725097656,
+          "y": 307.64654541015625
+        }
+      ]
+    },
+    {
+      "id": "mxadqcdi18h6",
+      "a": "mxadpap4xazn",
+      "b": "mxadnadhcs8y",
+      "type": "32 A",
+      "length": "",
+      "note": "",
+      "points": [
+        {
+          "x": 90.86217498779297,
+          "y": 254.89453125
+        }
+      ]
+    }
+  ]
+}
