@@ -1,0 +1,19 @@
+{
+  "id": "./?visning=felt",
+  "name": "Strømstudio",
+  "short_name": "Strømstudio",
+  "lang": "nb",
+  "start_url": "./?visning=felt",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#153c31",
+  "theme_color": "#153c31",
+  "icons": [
+    {
+      "src": "app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
